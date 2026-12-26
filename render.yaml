@@ -1,0 +1,7 @@
+# Configuration Render (Blueprint) : site statique, sans compilation.
+services:
+  - type: web
+    name: le-geni-pronostic
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: ./public
